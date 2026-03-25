@@ -71,7 +71,7 @@
     "@orpc/contract": "^1.13.4",
     "@orpc/openapi-client": "^1.13.4",
     "@orpc/tanstack-query": "^1.13.4",
-    "@remixicon/react": "^4.7.0",
+    "@remixicon/react": "^4.9.0",
     "@sentry/react": "^8.55.0",
     "@svgdotjs/svg.js": "^3.2.5",
     "@tailwindcss/typography": "^0.5.19",
